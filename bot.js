@@ -2,12 +2,12 @@ const mineflayer = require('mineflayer')
 
 // ===== AYARLAR =====
 const CONFIG = {
-  host: 'HardCoreSMPnet.aternos.me', // sunucu IP
-  port: 25565,
-  username: 'sucukluyumrta',       // botun nicki
-  password: 'bot12345',     // register/login şifresi
-  version: false,           // false = otomatik algıla (örn: '1.20.4' de yazabilirsin)
-  reconnectDelay: 5000      // atılınca kaç ms sonra tekrar girsin
+  host: process.env.MC_HOST || 'HardCoreSMPnet.aternos.me:12210',
+  port: Number(process.env.MC_PORT) || 12210,
+  username: process.env.MC_USER || 'sucukluyumurta',
+  password: process.env.MC_PASS || 'bot12345',
+  version: false,
+  reconnectDelay: 5000
 }
 
 let moveInterval = null
