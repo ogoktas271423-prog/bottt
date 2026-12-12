@@ -6,7 +6,7 @@ const CONFIG = {
   port: Number(process.env.MC_PORT) || 12210,
   username: process.env.MC_USER || 'sucukluyumurta',
   password: process.env.MC_PASS || 'bot12345',
-  version: false,
+  version: 26.2,
   reconnectDelay: 5000
 }
 
